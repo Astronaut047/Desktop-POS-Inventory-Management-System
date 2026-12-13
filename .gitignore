@@ -1,0 +1,9 @@
+## Visual Studio & .NET Build Files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dtbcache.v2
+*.vsidx
